@@ -1,0 +1,291 @@
+{
+  "class_name": "班级日历 · 参赛预览",
+  "updated_at": "2026-12-01T09:23:56Z",
+  "categories": [
+    {
+      "id": "all",
+      "name": "全体",
+      "color": "#3b6cf6",
+      "note": "面向全体的演示通知",
+      "default_on": true
+    },
+    {
+      "id": "study",
+      "name": "学业",
+      "color": "#7c5cff",
+      "note": "作业、课程与学习活动",
+      "default_on": true
+    },
+    {
+      "id": "practice",
+      "name": "实践",
+      "color": "#a855f7",
+      "note": "项目实践与作品提交",
+      "default_on": true
+    },
+    {
+      "id": "volunteer",
+      "name": "志愿",
+      "color": "#d08031",
+      "note": "公益体验与活动报名",
+      "default_on": true
+    },
+    {
+      "id": "aid",
+      "name": "资助",
+      "color": "#12a594",
+      "note": "申请流程演示",
+      "default_on": true
+    },
+    {
+      "id": "dorm",
+      "name": "宿舍",
+      "color": "#0ea5e9",
+      "note": "生活事务演示",
+      "default_on": true
+    },
+    {
+      "id": "career",
+      "name": "发展",
+      "color": "#64748b",
+      "note": "分享会与交流活动",
+      "default_on": true
+    },
+    {
+      "id": "admin",
+      "name": "行政",
+      "color": "#8a94a6",
+      "note": "班级事务",
+      "default_on": true
+    },
+    {
+      "id": "activity",
+      "name": "活动",
+      "color": "#db5a8b",
+      "note": "兴趣活动与集体安排",
+      "default_on": true
+    }
+  ],
+  "events": [
+    {
+      "id": "preview-project",
+      "title": "创意周作品提交",
+      "category": "study",
+      "category_ids": [
+        "study",
+        "practice"
+      ],
+      "detail": "提交一页方案和一段不超过 90 秒的展示视频。小组提交一份即可，文件名用作品名称。",
+      "source": "虚构演示通知",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-01",
+      "start_time": null,
+      "end_time": "23:59",
+      "note": "同一事项归入学业和实践。",
+      "default_on": true,
+      "links": [
+        {
+          "label": "作品提交说明",
+          "url": "demo-materials.html#submission"
+        },
+        {
+          "label": "一页方案模板",
+          "url": "demo-materials.html#template"
+        }
+      ]
+    },
+    {
+      "id": "preview-workshop",
+      "title": "海报工作坊",
+      "category": "activity",
+      "category_ids": [
+        "activity",
+        "practice"
+      ],
+      "detail": "带上手绘草稿，现场练习把活动通知改成一页易读的海报。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "start_time": "19:00",
+      "end_time": "20:30",
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "活动说明",
+          "url": "demo-materials.html#workshop"
+        }
+      ]
+    },
+    {
+      "id": "preview-volunteer",
+      "title": "图书整理志愿体验",
+      "category": "volunteer",
+      "category_ids": [
+        "volunteer",
+        "activity"
+      ],
+      "detail": "自愿参加。安排为一次整理和一次分类练习，报名时选择一个时段。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-04",
+      "start_time": null,
+      "end_time": "18:00",
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "报名资料样例",
+          "url": "demo-materials.html#signup"
+        }
+      ]
+    },
+    {
+      "id": "preview-aid",
+      "title": "学习材料补助流程",
+      "category": "aid",
+      "category_ids": [
+        "aid",
+        "admin"
+      ],
+      "detail": "演示申请金额为每人 80 元。准备材料用途说明和一份支出摘要。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-06",
+      "start_time": null,
+      "end_time": "17:00",
+      "note": "金额和流程均为演示设定。",
+      "default_on": true,
+      "links": [
+        {
+          "label": "申请说明",
+          "url": "demo-materials.html#aid"
+        }
+      ]
+    },
+    {
+      "id": "preview-checklist",
+      "title": "共享空间检查清单",
+      "category": "dorm",
+      "category_ids": [
+        "dorm"
+      ],
+      "detail": "按清单检查公共物品是否归位。发现遗漏时先记录物品类别，再核对上次借用登记。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "start_time": null,
+      "end_time": null,
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "检查清单",
+          "url": "demo-materials.html#checklist"
+        }
+      ]
+    },
+    {
+      "id": "preview-share",
+      "title": "项目经验分享会",
+      "category": "career",
+      "category_ids": [
+        "career",
+        "activity"
+      ],
+      "detail": "从选题、试做、反馈三个方面交流。每组准备一个例子，可现场提问。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "start_time": "18:30",
+      "end_time": "20:00",
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "活动说明",
+          "url": "demo-materials.html#workshop"
+        }
+      ]
+    },
+    {
+      "id": "preview-feedback",
+      "title": "本周学习反馈",
+      "category": "study",
+      "category_ids": [
+        "study",
+        "all"
+      ],
+      "detail": "回顾本周学习安排，写下一个做得好的地方和一个希望调整的地方。",
+      "source": "虚构演示通知",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-09",
+      "start_time": null,
+      "end_time": "21:00",
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "提交说明",
+          "url": "demo-materials.html#submission"
+        }
+      ]
+    },
+    {
+      "id": "preview-guide",
+      "title": "演示日历使用指南",
+      "category": "all",
+      "category_ids": [
+        "all"
+      ],
+      "detail": "在今日、时间轴和月历之间切换。打开我的提醒可以订阅分类或为单条事项设置提醒。",
+      "source": "虚构演示通知",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "note": "",
+      "default_on": true,
+      "links": [
+        {
+          "label": "预览版使用指南",
+          "url": "demo-materials.html#guide"
+        }
+      ]
+    },
+    {
+      "id": "preview-idea",
+      "title": "读书交换主题征集",
+      "category": "activity",
+      "category_ids": [
+        "activity"
+      ],
+      "detail": "提出一种想交流的读书主题。具体时间确定后会更新到月历。",
+      "source": "虚构演示通知",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "note": "",
+      "default_on": false,
+      "links": []
+    },
+    {
+      "id": "preview-past",
+      "title": "前期需求征集",
+      "category": "admin",
+      "category_ids": [
+        "admin"
+      ],
+      "detail": "这条虚构事项的截止时间已经过去，可在管理页演示恢复被清理的日志。",
+      "source": "虚构演示通知",
+      "start_date": "2026-11-27",
+      "end_date": "2026-11-29",
+      "start_time": null,
+      "end_time": "18:00",
+      "note": "",
+      "default_on": true,
+      "links": []
+    }
+  ]
+}
